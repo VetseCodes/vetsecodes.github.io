@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Vets & Code - Desenvolvedor Full Stack especializado em sistemas web modernos.">
+    <title>Vets & Code | Desenvolvedor Full Stack</title>
+    
+    <!-- Google Fonts: Inter & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Vets & Code</a>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#contato" class="btn-outline">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-container reveal">
+                <p class="greeting">Olá, bem-vindo</p>
+                <h1 class="hero-title">Vets & <span class="highlight">Code</span></h1>
+                <h2 class="hero-subtitle">Desenvolvedor Full Stack</h2>
+                <p class="hero-desc">Criando soluções web modernas, responsivas e de alto desempenho com foco na experiência do usuário e arquitetura de qualidade.</p>
+                
+                <div class="hero-actions">
+                    <a href="#projetos" class="btn-primary">Ver Projetos <i class="ph ph-arrow-right"></i></a>
+                    <a href="#contato" class="btn-secondary">Fale Comigo</a>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section id="projetos" class="projects">
+            <div class="container reveal">
+                <h2 class="section-title">Trabalhos em Destaque</h2>
+                
+                <div class="projects-grid">
+                    <!-- Projeto 1: VetMonitor -->
+                    <article class="project-card">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>VetMonitor</h3>
+                                <i class="ph-fill ph-heartbeat"></i>
+                            </div>
+                            <p>Sistema de suporte clínico para monitoramento anestésico veterinário. Ferramenta de alta fidelidade que calcula dosagens dinâmicas e controla dados fisiológicos dos pacientes em tempo real.</p>
+                            
+                            <ul class="tech-tags">
+                                <li>Python</li>
+                                <li>Django</li>
+                                <li>JavaScript</li>
+                                <li>Clínica</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="#" onclick="openModal('vetmonitor'); return false;" class="project-link" title="Ver Álbum de Fotos"><i class="ph ph-images"></i> Ver Álbum</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Projeto 2: Recinto -->
+                    <article class="project-card">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>Recinto</h3>
+                                <i class="ph-fill ph-paw-print"></i>
+                            </div>
+                            <p>Plataforma avançada para cadastro e gerenciamento de animais. Foco extremo na experiência de uso em dispositivos móveis (Mobile First), garantindo fluidez em qualquer tela.</p>
+                            
+                            <ul class="tech-tags">
+                                <li>HTML5</li>
+                                <li>CSS3</li>
+                                <li>Mobile Design</li>
+                                <li>UI/UX</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="#" onclick="openModal('recinto'); return false;" class="project-link" title="Ver Álbum de Fotos"><i class="ph ph-images"></i> Ver Álbum</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Projeto 3: Web Finanças -->
+                    <article class="project-card">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>Web Finanças</h3>
+                                <i class="ph-fill ph-chart-line-up"></i>
+                            </div>
+                            <p>Solução completa para gestão financeira construída com Django. Permite rastreamento detalhado de despesas, orçamentos e relatórios em um painel interativo.</p>
+                            
+                            <ul class="tech-tags">
+                                <li>Django</li>
+                                <li>Python</li>
+                                <li>Banco de Dados</li>
+                                <li>Finanças</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="#" onclick="openModal('webfinancas'); return false;" class="project-link" title="Ver Álbum de Fotos"><i class="ph ph-images"></i> Ver Álbum</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Projeto 4: Landing Pages -->
+                    <article class="project-card">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>Criação de Landing Pages</h3>
+                                <i class="ph-fill ph-browsers"></i>
+                            </div>
+                            <p>Desenvolvimento de páginas web focadas em conversão, com design moderno, carregamento ultra-rápido e otimização para SEO e mobile.</p>
+                            
+                            <ul class="tech-tags">
+                                <li>HTML5</li>
+                                <li>CSS3</li>
+                                <li>JavaScript</li>
+                                <li>Design Premium</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="#" onclick="openModal('landingpages'); return false;" class="project-link" title="Ver Álbum de Fotos"><i class="ph ph-images"></i> Ver Álbum</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades" class="skills">
+            <div class="container reveal">
+                <h2 class="section-title">Habilidades & Tecnologias</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <i class="ph ph-file-html"></i>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="ph ph-file-css"></i>
+                        <span>CSS3 & Animações</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="ph ph-file-js"></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="ph ph-file-py"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="ph ph-cube"></i>
+                        <span>Django</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="ph ph-database"></i>
+                        <span>SQL & Bancos</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="ph ph-device-mobile"></i>
+                        <span>Mobile First</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="ph ph-git-branch"></i>
+                        <span>Git & GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="contact">
+            <div class="container reveal">
+                <div class="contact-box glass">
+                    <h2 class="section-title">Vamos tirar suas ideias do papel?</h2>
+                    <p>Estou sempre aberto a novos projetos e desafios interessantes. Sinta-se à vontade para entrar em contato.</p>
+                    
+                    <div class="contact-links">
+                        <a href="mailto:pedrolucasfinancas@gmail.com" class="btn-primary email-btn">
+                            <i class="ph ph-envelope-simple"></i> pedrolucasfinancas@gmail.com
+                        </a>
+                        <a href="https://github.com/piter4422" target="_blank" class="btn-outline contact-btn">
+                            <i class="ph ph-github-logo"></i> GitHub
+                        </a>
+                        <a href="https://wa.me/5599984168175" target="_blank" class="btn-primary whatsapp-btn">
+                            <i class="ph ph-whatsapp-logo"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Vets & Code. Todos os direitos reservados.</p>
+            <p class="footer-sub">Desenvolvido com dedicação por um Desenvolvedor Full Stack.</p>
+        </div>
+    </footer>
+
+    <!-- Modal / Lightbox -->
+    <div id="imageModal" class="modal">
+        <span class="close-modal" onclick="closeModal()"><i class="ph ph-x"></i></span>
+        <div class="modal-content">
+            <button class="nav-btn prev-btn" onclick="changeImage(-1)"><i class="ph ph-caret-left"></i></button>
+            <div class="modal-img-container">
+                <img id="modalImg" src="" alt="Project Image">
+            </div>
+            <button class="nav-btn next-btn" onclick="changeImage(1)"><i class="ph ph-caret-right"></i></button>
+        </div>
+        <div class="modal-indicators" id="modalIndicators"></div>
+        <div class="empty-album-msg" id="emptyAlbumMsg" style="display: none;">
+            <i class="ph ph-image"></i>
+            <p>Ainda não há imagens para este projeto.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
